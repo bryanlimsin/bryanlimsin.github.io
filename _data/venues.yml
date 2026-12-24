@@ -1,13 +1,14 @@
 # Journal titles shown beside each paper, keyed by the "abbr" in papers.bib.
-# These are typeset to resemble each journal's own title; they are not the official logo files.
+# With "logo", the journal's own logo is shown (in white), from assets/img/journals/.
+# Without it, the title is typeset in the style of the journal; that is not the official logo.
 #   title: the journal's title (HTML allowed)   color: tile color   font: serif or sans
 bioRxiv:
   title: 'bioR<i style="font-family: Georgia, serif">χ</i>iv'
   color: "#bd2736"
   font: sans
-  size: 1.35rem
 Nat Commun:
   title: nature<br>communications
+  logo: /assets/img/journals/nature-communications.svg
   color: "#404040"
   font: serif
 Nat Immunol:
@@ -16,21 +17,18 @@ Nat Immunol:
   font: serif
 Cell Res:
   title: Cell<br>Research
+  logo: /assets/img/journals/cell-research.svg
   color: "#1d5c8f"
   font: serif
-  size: 1.05rem
 EMBO Rep:
   title: 'EMBO<br><span style="color: inherit; font-weight: 400">reports</span>'
   color: "#2f6b3a"
   font: sans
-  size: 1.05rem
 Cell Rep:
   title: Cell<br>Reports
   color: "#007dbc"
   font: sans
-  size: 1.05rem
 PNAS:
   title: PNAS
   color: "#1f3f6e"
   font: sans
-  size: 1.5rem

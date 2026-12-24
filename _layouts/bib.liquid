@@ -13,9 +13,17 @@
           {% endif %}
           <div
             class="rounded"
-            style="display: flex; align-items: center; justify-content: center; width: 100%; max-width: 8.5rem; min-height: 3.5rem; padding: 0.4rem; background-color: {{ venue.color }}; font-family: {{ venue_font }}; font-size: {{ venue.size | default: '0.85rem' }}; font-weight: 700; line-height: 1.1"
+            style="container-type: inline-size; display: flex; align-items: center; justify-content: center; width: 100%; max-width: 8.5rem; min-height: 3.5rem; padding: 0.25rem; background-color: {{ venue.color }}; font-family: {{ venue_font }}; font-weight: 700; line-height: 1.15"
           >
-            <div style="color: #fff; text-align: center">{{ venue.title }}</div>
+            {% if venue.logo %}
+              <img
+                src="{{ venue.logo | relative_url }}"
+                alt="{{ venue.title | replace: '<br>', ' ' }}"
+                style="width: 88%; filter: brightness(0) invert(1)"
+              >
+            {% else %}
+              <div style="color: #fff; font-size: min(0.8rem, 11cqw); text-align: center">{{ venue.title }}</div>
+            {% endif %}
           </div>
         {% else %}
           <abbr class="badge rounded w-100">{{ entry.abbr }}</abbr>
