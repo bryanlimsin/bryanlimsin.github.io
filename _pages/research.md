@@ -29,6 +29,14 @@ nav_order: 1
   .topic-paper {
     margin-left: clamp(1rem, 4vw, 2.5rem);
   }
+
+  /* Closing link for the whole page, set apart from the last topic. */
+  .page-end {
+    margin-top: 5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--global-divider-color);
+    text-align: center;
+  }
 </style>
 
 ## Current Research at Gilead Sciences, Inc.
@@ -61,4 +69,4 @@ T cells within the tumor undergo chronic antigen stimulation, driving them towar
 
 </div>
 
-[See all publications]({{ '/publications/' | relative_url }})
+<p class="page-end"><a href="{{ '/publications/' | relative_url }}">See all publications</a></p>
