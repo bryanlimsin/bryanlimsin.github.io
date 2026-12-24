@@ -10,7 +10,7 @@ profile:
   image_circular: true # crops the image to make it circular
 
 selected_papers: false # the list is added at the end of this page instead, so its heading can be capitalized
-social: true # includes social icons at the bottom of the page
+social: true # includes social icons next to the name
 ---
 
 <style>
@@ -19,6 +19,32 @@ social: true # includes social icons at the bottom of the page
     float: right;
     width: clamp(104px, 20vw, 180px);
     margin: 0 0 1rem 1.5rem;
+  }
+
+  /* Small profile icons next to the name. */
+  .post-header .name-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 1.5rem;
+  }
+  .post-header .name-row .post-title {
+    margin-bottom: 0;
+  }
+  .post-header .contact-icons {
+    display: flex;
+    gap: 0.9rem;
+    font-size: 1.6rem;
+    line-height: 1;
+  }
+  @media (max-width: 575px) {
+    .post-header .name-row {
+      column-gap: 1rem;
+    }
+    .post-header .contact-icons {
+      gap: 0.75rem;
+      font-size: 1.25rem;
+    }
   }
 </style>
 
