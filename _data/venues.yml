@@ -1,9 +1,2 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
-
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+# Badge colours and links for journals, keyed by the "abbr" in papers.bib.
+{}
