@@ -20,6 +20,10 @@ social: true # includes social icons next to the name
     width: clamp(104px, 20vw, 180px);
     margin: 0 0 1rem 1.5rem;
   }
+  /* Black edge around the picture (it turns light in dark mode so it stays visible). */
+  .post .profile img {
+    border: 3px solid var(--global-text-color);
+  }
 
   /* Small profile icons next to the name. */
   .post-header .name-row {

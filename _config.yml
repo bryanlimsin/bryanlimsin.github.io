@@ -246,7 +246,6 @@ exclude:
   - _posts/
   - _pages/books.md
   - _books/
-  - _pages/cv.md
   - _pages/dropdown.md
   - _pages/news.md
   - _news/
