@@ -19,7 +19,7 @@
               <img
                 src="{{ venue.logo | relative_url }}"
                 alt="{{ venue.title | replace: '<br>', ' ' }}"
-                style="width: 88%; filter: brightness(0) invert(1)"
+                style="max-width: 92%; max-height: 2rem; filter: brightness(0) invert(1)"
               >
             {% else %}
               <div style="color: #fff; font-size: min(0.8rem, 11cqw); text-align: center">{{ venue.title }}</div>

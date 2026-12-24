@@ -13,6 +13,7 @@ Nat Commun:
   font: serif
 Nat Immunol:
   title: nature<br>immunology
+  logo: /assets/img/journals/nature-immunology.svg
   color: "#404040"
   font: serif
 Cell Res:
@@ -21,7 +22,8 @@ Cell Res:
   color: "#1d5c8f"
   font: serif
 EMBO Rep:
-  title: 'EMBO<br><span style="color: inherit; font-weight: 400">reports</span>'
+  title: EMBO<br>reports
+  logo: /assets/img/journals/embo-reports.png # the title from the journal's cover
   color: "#2f6b3a"
   font: sans
 Cell Rep:
