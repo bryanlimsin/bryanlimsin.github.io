@@ -23,17 +23,27 @@ nav_order: 1
     font-size: 1.05rem;
     font-weight: 500;
   }
+
+  /* Each level steps to the right, so topics sit inside their section. */
+  .topic,
+  .topic-paper {
+    margin-left: clamp(1rem, 4vw, 2.5rem);
+  }
 </style>
 
-## Current research
+## Current Research at Gilead Sciences, Inc.
 
 My current research focuses on myeloid cells within the tumor microenvironment (TME).
 
-## Ph.D. research at Duke University
+## Ph.D. Research at Duke University
+
+<div class="topic" markdown="1">
 
 ### Neoadjuvant immunotherapy
 
 Treating tumors with immunotherapy prior to surgery can improve systemic anti-tumor immunity. My research focused on new targets that can improve egress of T cells in an effort to counter metastatic recurrence.
+
+<div class="topic-paper" markdown="1">
 
 #### Related paper
 
@@ -43,8 +53,12 @@ Treating tumors with immunotherapy prior to surgery can improve systemic anti-tu
 
 </div>
 
+</div>
+
 ### T cell exhaustion
 
 T cells within the tumor undergo chronic antigen stimulation, driving them towards exhaustion. Understanding the heterogeneity of T cells allows us to uncover potential subsets that are therapeutically malleable. My research focused on identifying such subsets and potential molecular targets.
+
+</div>
 
 [See all publications]({{ '/publications/' | relative_url }})
