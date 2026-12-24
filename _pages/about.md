@@ -7,11 +7,20 @@ subtitle: Immunologist
 profile:
   align: right
   image: profile_placeholder.svg # blank spot; to use a photo, add it to assets/img/ and put its file name here
-  image_circular: false # crops the image to make it circular
+  image_circular: true # crops the image to make it circular
 
 selected_papers: false # the list is added at the end of this page instead, so its heading can be capitalized
 social: true # includes social icons at the bottom of the page
 ---
+
+<style>
+  /* Keep the picture small and on the right at every screen size. */
+  .post .profile {
+    float: right;
+    width: clamp(104px, 20vw, 180px);
+    margin: 0 0 1rem 1.5rem;
+  }
+</style>
 
 I'm an immunologist and a postdoctoral scientist in immuno-oncology at Gilead Sciences.
 
