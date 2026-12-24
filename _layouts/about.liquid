@@ -6,7 +6,8 @@ layout: default
     <div class="name-row">
       <h1 class="post-title">
         {% if site.title == 'blank' %}
-          <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
+          {{ site.first_name }}
+          {{ site.middle_name }}
           {{ site.last_name }}
         {% else %}
           {{ site.title }}
@@ -19,7 +20,12 @@ layout: default
         </div>
       {% endif %}
     </div>
-    <p class="desc">{{ page.subtitle }}</p>
+    <p class="desc">
+      {% if page.icon -%}
+        <i class="{{ page.icon }}" aria-hidden="true" style="margin-right: 0.35em; color: var(--global-theme-color)"></i>
+      {%- endif %}
+      {{- page.subtitle -}}
+    </p>
   </header>
 
   <article>

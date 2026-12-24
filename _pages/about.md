@@ -3,6 +3,7 @@ layout: about
 title: About
 permalink: /
 subtitle: Immunologist
+icon: fa-solid fa-shield-virus # symbol beside the subtitle, from https://fontawesome.com/icons
 
 profile:
   align: right
@@ -34,6 +35,7 @@ social: true # includes social icons next to the name
   }
   .post-header .name-row .post-title {
     margin-bottom: 0;
+    font-size: 2.9rem;
   }
   .post-header .contact-icons {
     display: flex;
@@ -43,10 +45,13 @@ social: true # includes social icons next to the name
   }
   @media (max-width: 575px) {
     .post-header .name-row {
-      column-gap: 1rem;
+      column-gap: 0.9rem;
+    }
+    .post-header .name-row .post-title {
+      font-size: 2.6rem;
     }
     .post-header .contact-icons {
-      gap: 0.75rem;
+      gap: 0.6rem;
       font-size: 1.25rem;
     }
   }
