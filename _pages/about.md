@@ -48,7 +48,7 @@ social: true # includes social icons next to the name
   }
 </style>
 
-I'm an immunologist and a postdoctoral scientist in immuno-oncology at Gilead Sciences.
+I'm a postdoctoral scientist in Immuno-oncology at Gilead Sciences.
 
 I completed my Ph.D. in May 2025 in the Department of Integrative Immunobiology at Duke University. My primary research project investigated the utility of neoadjuvant immunotherapy to harness the anti-metastatic potential of intratumoral CD8<sup>+</sup> T cells. Other side projects I worked on investigated the potential of unconventional TCR or transcriptional regulators in mediating the development of exhausted T cells.
 

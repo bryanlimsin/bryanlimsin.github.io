@@ -2,6 +2,7 @@
 layout: page
 permalink: /research/
 title: Research
+icon: fa-solid fa-microscope # symbol beside the heading, from https://fontawesome.com/icons
 description: Myeloid cells, T cells and tumor immunity.
 nav: true
 nav_order: 1

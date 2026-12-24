@@ -2,6 +2,7 @@
 layout: page
 permalink: /teaching/
 title: Teaching
+icon: fa-solid fa-chalkboard-user # symbol beside the heading, from https://fontawesome.com/icons
 description: Teaching statement, experience and training.
 nav: true
 nav_order: 3
